@@ -1,16 +1,17 @@
-## Hi there 👋
+# CHANT
 
-<!--
-**iamChant/iamChant** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Working DJ in Seoul. Independent software builder.**
 
-Here are some ideas to get you started:
+I build tools for the work that happens before a set: organizing a library, switching DJ software, and getting tracks ready for the booth.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project · QUZIC
+
+QUZIC is a desktop app for moving DJ libraries between **Serato** and **rekordbox**. I built it for DJs who switch setups and don’t want to rebuild their libraries by hand.
+
+**[Download for macOS or Windows](https://github.com/iamChant/quzic-releases/releases/latest)** · [Release history](https://github.com/iamChant/quzic-releases/releases)
+
+The release repository hosts installers. The application source is private.
+
+## Elsewhere
+
+[DJ press kit](https://chant.kr/) · [Instagram](https://www.instagram.com/chant.kr/)
